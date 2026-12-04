@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="description" content="Privacy Policy for Vtora's WHOOP integration.">
-  <title>Vtora Privacy Policy — WHOOP Integration</title>
+  <title>Vtora Privacy Policy: WHOOP Integration</title>
   <style>
     :root{--bg:#f5f7f2;--card:#fff;--text:#172019;--muted:#5d685f;--line:#dce3dc;--accent:#2f6e4f;--warn:#7a4e00;--warn-bg:#fff6dc}
     @media(prefers-color-scheme:dark){:root{--bg:#101512;--card:#171e19;--text:#eef4ef;--muted:#aab6ad;--line:#303b33;--accent:#8bd1aa;--warn:#ffd77b;--warn-bg:#30260d}}
@@ -20,90 +20,84 @@
 <main>
   <div class="eyebrow">Vtora · Legal</div>
   <h1>Privacy Policy</h1>
-  <p class="meta"><strong>WHOOP integration</strong><br>Effective: October 26, 2026 · Last updated: October 26, 2026</p>
-
-  <div class="notice"><strong>Draft notice:</strong> This policy contains clearly marked facts the Vtora operator must confirm before production launch. It should not be submitted to WHOOP as final until every <strong>[CONFIRM BEFORE LAUNCH]</strong> item is resolved.</div>
+  <p class="meta"><strong>WHOOP integration</strong><br>Effective: October 26, 2026 · Last updated: December 4, 2026</p>
 
   <section>
     <h2>1. Who operates Vtora</h2>
-    <p>Vtora is a fitness application currently identified in its application configuration as <strong>Vtora</strong> (bundle identifier <code>com.carlohady.forma</code>).</p>
-    <p><span class="tag">[CONFIRM BEFORE LAUNCH]</span> Add the legal name of the individual or company that controls Vtora, its business address, country of establishment, and a monitored privacy/support email address.</p>
+    <p>Vtora is a food, training and health tracking app (bundle identifier <code>com.carlohady.forma</code>). It is operated by Carlo Hady, Felopater Amir and Omar Hossam ("we", "us"). Questions or requests about your data: <a href="mailto:carlo.ayaad@gmail.com">carlo.ayaad@gmail.com</a>.</p>
   </section>
 
   <section>
     <h2>2. What this policy covers</h2>
-    <p>This policy explains how Vtora handles personal information when you connect your WHOOP account. WHOOP separately processes information under its own privacy policy. Vtora is not owned by, endorsed by, or affiliated with WHOOP, Inc.</p>
+    <p>This policy explains how Vtora handles your information when you connect your WHOOP account. It adds to the main <a href="privacy.html">Vtora Privacy Policy</a>, which covers everything else. WHOOP processes your information under its own privacy policy. Vtora is not owned by, endorsed by, or affiliated with WHOOP, Inc.</p>
   </section>
 
   <section>
-    <h2>3. Information requested from WHOOP</h2>
-    <p>Vtora will request access only after you choose to connect WHOOP and approve the OAuth consent screen. The WHOOP API can make the following categories available, depending on the scopes Vtora requests:</p>
+    <h2>3. Information we get from WHOOP</h2>
+    <p>Vtora asks for access only after you choose Connect WHOOP in Settings, Connected apps and devices, and approve WHOOP's consent screen. Vtora requests these WHOOP scopes: <code>offline</code>, <code>read:recovery</code>, <code>read:cycles</code>, <code>read:sleep</code>, <code>read:workout</code>, <code>read:profile</code> and <code>read:body_measurement</code>.</p>
     <ul>
-      <li>basic profile information, such as name, email address, and WHOOP user ID;</li>
-      <li>recovery information, including recovery score, heart-rate variability, and resting heart rate;</li>
-      <li>physiological cycle and strain information;</li>
-      <li>workout information, including activity type, strain, heart-rate summaries, and timestamps;</li>
-      <li>sleep information, including sleep performance, duration, and sleep-stage summaries;</li>
-      <li>body measurements, such as height, weight, and maximum heart rate; and</li>
-      <li>OAuth access and refresh tokens needed to maintain the connection.</li>
+      <li>Recovery: recovery score, heart rate variability and resting heart rate.</li>
+      <li>Cycles: daily strain.</li>
+      <li>Sleep: sleep performance, duration and sleep stage summaries.</li>
+      <li>Workouts: activity type, strain, heart rate summaries and times.</li>
+      <li>Profile: only your WHOOP user ID is kept, to link the connection to your Vtora account. Your WHOOP name and email are not stored.</li>
+      <li>Body measurements: the scope is requested, but Vtora does not currently read or store them.</li>
+      <li>Connection tokens: the <code>offline</code> scope gives a refresh token so the connection keeps working. Tokens are kept on our server only and never sent to the app.</li>
     </ul>
-    <p><span class="tag">[CONFIRM BEFORE LAUNCH]</span> Replace this list with the exact OAuth scopes Vtora requests. Delete every category Vtora does not use. State whether the <code>offline</code> scope and refresh tokens are used.</p>
+    <p>When you connect, Vtora loads the last 30 days. After that, WHOOP tells our server about new or changed records, and opening the app also catches up.</p>
   </section>
 
   <section>
     <h2>4. How Vtora uses WHOOP information</h2>
-    <p>Vtora may use the WHOOP information you authorize to display your fitness, recovery, sleep, and training insights inside the app and to support features you deliberately use.</p>
-    <p>Vtora will not use WHOOP data for advertising or to train, fine-tune, test, or improve artificial-intelligence or machine-learning models. Vtora will not sell WHOOP data.</p>
-    <p><span class="tag">[CONFIRM BEFORE LAUNCH]</span> Describe each actual feature that uses WHOOP data, including whether any automated coaching, recommendations, analytics, or notifications receive it. Do not launch any use that is not described here and shown during consent.</p>
+    <ul>
+      <li>To show your WHOOP recovery, sleep, strain and workouts in the Health and Activity screens. WHOOP data is shown next to your own Vtora logs and never overwrites them.</li>
+      <li>In the AI coach: when you ask a question that needs it, the coach can include your WHOOP workouts, recovery and cycles in what it sends to our AI provider, Anthropic (Claude), or Google (Gemini) when Anthropic is not available, to write that answer. The messages and answers are not stored on our server.</li>
+      <li>In notifications: reminders are worked out on your phone and may use your WHOOP numbers.</li>
+    </ul>
+    <p>WHOOP workouts are never posted to the Community. Vtora does not use WHOOP data for advertising, does not sell it, and does not use it to train, fine tune or test artificial intelligence or machine learning models.</p>
   </section>
 
   <section>
     <h2>5. Where information is processed and stored</h2>
-    <p>The current Vtora repository configuration identifies Supabase as an application service. The repository evidence reviewed for this draft does not establish whether WHOOP data or OAuth tokens are stored there, only on the device, or with other providers.</p>
-    <p><span class="tag">[CONFIRM BEFORE LAUNCH]</span> State precisely where WHOOP data and tokens are processed and stored; name every service provider that can receive them; identify the countries involved; and link to each provider's privacy terms where appropriate.</p>
+    <p>Your WHOOP tokens and WHOOP records are stored in our Supabase database in the European Union (Ireland), under your Vtora account. Only our server can read the tokens. The app can read only your own WHOOP records. To check that WHOOP's update notices are genuine, our server keeps each notice's ID and time of arrival, with no health data in it.</p>
+    <p>Service providers that can receive WHOOP information: Supabase (hosting, EU, Ireland), and Anthropic or Google only for coach answers as described above.</p>
   </section>
 
   <section>
     <h2>6. Sharing and disclosure</h2>
-    <p>Vtora will not expose WHOOP data to other users or third parties unless you explicitly opt in to that specific sharing and the disclosure is described in this policy. Information may be disclosed when required by law, or to service providers that process it only to operate Vtora under appropriate confidentiality and security obligations.</p>
-    <p><span class="tag">[CONFIRM BEFORE LAUNCH]</span> List the actual processors and any user-to-user or coach-sharing features. If there are none, say so expressly after verification.</p>
+    <p>Your WHOOP data is not shown to other Vtora users and is not shared with anyone except the service providers named above. We may disclose information when the law requires it.</p>
   </section>
 
   <section>
     <h2>7. Retention and deletion</h2>
-    <p>Vtora should retain WHOOP information only for as long as needed for the disclosed integration purpose and any legal obligations. Disconnecting WHOOP should revoke Vtora's WHOOP access and stop future collection.</p>
-    <p><span class="tag">[CONFIRM BEFORE LAUNCH]</span> Insert concrete retention periods for WHOOP records, cached data, logs, backups, and OAuth tokens. Describe the in-app disconnect path and the verified process and timeframe for deleting already stored WHOOP data.</p>
+    <p>WHOOP information is kept while your WHOOP connection is active. When WHOOP tells us a record was deleted, we delete it too.</p>
+    <p>Disconnecting WHOOP in Settings, Connected apps and devices revokes Vtora's access at WHOOP and deletes your WHOOP tokens and all your WHOOP records from our server straight away. Deleting your Vtora account does the same, and removing the account also removes any WHOOP rows that remain. Copies in our hosting provider's database backups, if any, are removed when those backups expire.</p>
   </section>
 
   <section>
     <h2>8. Your choices and rights</h2>
-    <p>You can decline to connect WHOOP. You can revoke Vtora's access through Vtora's disconnect control (once implemented and verified) or through WHOOP's connected-app controls. Depending on where you live, you may also have rights to request access, correction, deletion, restriction, portability, or objection.</p>
-    <p><span class="tag">[CONFIRM BEFORE LAUNCH]</span> Add a working request channel, identity-verification process, response timeframe, applicable regional disclosures, and any appeal or regulator-contact information required in the markets where Vtora is offered.</p>
+    <p>You can choose not to connect WHOOP. You can disconnect at any time in Vtora, or remove Vtora from the connected apps in your WHOOP account. Depending on where you live, you may have the right to ask for access, correction, deletion, restriction, portability of your data, or to object to its use. Email <a href="mailto:carlo.ayaad@gmail.com">carlo.ayaad@gmail.com</a> from the email address of your Vtora account, and we will answer within 30 days. You can also contact your local data protection authority.</p>
   </section>
 
   <section>
     <h2>9. Security</h2>
-    <p>Vtora is expected to use reasonable administrative, technical, and physical safeguards, including encrypted transport and encryption at rest for stored WHOOP data and tokens. No method of storage or transmission is completely secure.</p>
-    <p><span class="tag">[CONFIRM BEFORE LAUNCH]</span> Verify encryption at rest, secret storage, access controls, incident response, and that the WHOOP client secret is used only on a secure server and never embedded in the mobile app.</p>
+    <p>All traffic between the app, our server and WHOOP is encrypted (HTTPS). The WHOOP client secret and your refresh token are kept only on our server and are never put in the app. Access to the stored tokens is limited to our server, and each person can read only their own WHOOP records. No method of storage or transmission is completely secure.</p>
   </section>
 
   <section>
     <h2>10. Children</h2>
-    <p><span class="tag">[CONFIRM BEFORE LAUNCH]</span> State Vtora's minimum user age and the approach to parental consent and deletion. This must match the app's actual onboarding and the laws of each launch market.</p>
+    <p>Vtora is for ages 13 and over. We do not knowingly collect data from children under 13. If you believe a child under 13 has connected WHOOP, email us and we will delete the data.</p>
   </section>
 
   <section>
     <h2>11. Changes to this policy</h2>
-    <p>Vtora may update this policy as the integration or legal requirements change. The effective date above will be revised, and material changes will be communicated through the app or another appropriate channel when required.</p>
+    <p>We will post any change to this policy on this page and update the date at the top.</p>
   </section>
 
   <section>
     <h2>12. Contact</h2>
-    <p><span class="tag">[CONFIRM BEFORE LAUNCH]</span><br>
-      Privacy/support email: <strong>not yet provided</strong><br>
-      Legal operator: <strong>not yet provided</strong><br>
-      Postal address: <strong>not yet provided</strong>
-    </p>
+    <p>Carlo Hady, Felopater Amir and Omar Hossam, operators of Vtora<br>
+    Email: <a href="mailto:carlo.ayaad@gmail.com">carlo.ayaad@gmail.com</a></p>
   </section>
 
   <footer>WHOOP is a trademark of WHOOP, Inc. Use of the WHOOP API is subject to WHOOP's terms and the permissions granted by each member.</footer>
